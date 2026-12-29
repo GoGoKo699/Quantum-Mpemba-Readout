@@ -72,10 +72,12 @@ D_B^{[m_n]}(n,t_n(v))&\longrightarrow G(kv).
 
 Since $`k>1`$, B is farther throughout this limiting window. In fact the positive part of the optimized A-minus-B gap converges to zero uniformly over all nonnegative times. Any sequence of caps whose optimized scores reproduce both signs with fixed positive margins needs $`m_n=\Omega(n)`$. The full batch suffices. We leave the required fraction undetermined.
 
+**One persistent qubit.** Feed one arrival at a time to a receiver with a noiseless two-level memory and free classical storage. The [centered tilt test](memory.md) recovers the two signs with asymptotic margins above 0.00225, even with uniformly weak gates. Its limiting early bias is $`r\sqrt{1-e^{-9/4}}`$. The classical-record result with group cap one proves that two persistent levels are minimal for this reversal of optimized scores.
+
 ## Why grouping matters
 
 The population test is classical even with the most powerful detector. In contrast, the tilt affects how a large spin points. Its direction can separate the two states more than a measurement of one spin component predicts. The gain depends on the remaining tilt. Early in the window it outweighs the population signal. Later even the fidelity bound forbids that ordering. All sublinear groups retain the ordinary Gaussian test along the known direction.
 
 The bath polarization is essential to this example. At $`r=0`$ the equilibrium is invariant under every unitary. Rotate each initial vector to the same axis. A depolarizing channel then takes the longer vector to the shorter while preserving equilibrium, certifying a fixed order at every size and cap. At the opposite endpoint a pure bath would invalidate the full-rank likelihood argument.
 
-The result concerns optimal discrimination with a single batch per decision. It does not preclude inferring a crossing from separately calibrated data, designing a nonoptimal statistic that crosses, or passing quantum information through a small persistent memory. No larger single-qubit relaxation exponent, circuit efficiency or universal crossing for arbitrary distance measures is claimed.
+The result concerns optimal discrimination with a single batch per decision. It does not preclude inferring a crossing from separately calibrated data or designing a nonoptimal statistic that crosses. No larger single-qubit relaxation exponent, circuit efficiency or universal crossing for arbitrary distance measures is claimed.

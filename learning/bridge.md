@@ -19,3 +19,9 @@ Read [Chapter 7](https://cs.uwaterloo.ca/~watrous/TQI/TQI.7.pdf), Sections 7.1.1
 Compare two allowed one-spin choices under the tilt. An energy measurement has exactly the same population law as equilibrium. A transverse measurement produces a small signed bias. A policy could toss a coin to choose between them for the entire batch. Its conditional sensitivity would then depend on the coin even as the batch grows.
 
 This illustrates why replacing the whole experiment by a single normal distribution requires proof. [The block analysis](../science/blocks.md) first bounds the rare outcomes and the attainable variance, then gives a hypothetical observer extra data to fill precisely the missing variance. Forgetting the extra data is always allowed. The resulting upper bound is attained by measuring the transverse component alone. The probability estimates, thermal spin comparison and reversal are worked out in the project beyond the book's background material.
+
+## Why one qubit changes the answer
+
+Read [Chapter 2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf), Section 2.2, on quantum channels. Compare two ways to end each arrival. A measured classical label fixes the conditioning in the group proof. A retained qubit can still have off-diagonal entries. Conjugate by a two-qubit rotation and trace out just the specimen. Which terms in the new transverse component would disappear if you dephased the memory first?
+
+In the [centered test](../science/memory.md#center-the-actual-pair), draw the segment between the two hypotheses. Its midpoint lies on the new longitudinal axis, but its endpoints have different heights. Use Theorem 3.4 to check the sign of the decision and distinguish the achieved bias from the optimal score. In the update, follow the difference of the transverse components and the sum of the heights. This explains why unequal heights can cancel in the score even though the two input spectra differ.

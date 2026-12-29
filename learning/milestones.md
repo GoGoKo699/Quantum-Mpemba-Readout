@@ -1,6 +1,6 @@
 # From one thermal qubit to a collective reversal
 
-The first 12 milestones assemble a physical test, a way of measuring its power and a representation of many identical spins. The next 18 put these together in two proofs and compare their conclusions. [The bridge](bridge.md) explains the Watrous sections below. For probability arguments beyond that source, follow the linked proof directly.
+The first 12 milestones assemble a physical test, a way of measuring its power and a representation of many identical spins. The next 18 put these together in the joint, group and memory arguments. [The bridge](bridge.md) explains the Watrous sections below. For probability arguments beyond that source, follow the linked proof directly.
 
 ## Background and preliminaries
 
@@ -122,6 +122,6 @@ From M16 and M27, integrate the positive part of the likelihood deficit under th
 
 From M17 and M28, analyze signals tending to zero and infinity. Use subsequences to infer the necessary linear group scale for a nonvanishing reversal. See [uniformity over times](../science/blocks.md#from-likelihoods-to-order).
 
-### M30 · What does a collective Mpemba effect mean here?
+### M30 · How little has to survive between arrivals?
 
-Combine M13, M21 and M29. Explain how one local decay rate supports a joint crossing despite fixed optimal order with sublinear groups. Use the [unpolarized boundary case](../science/README.md#why-grouping-matters) and [related work](../references/README.md) to separate measurement resources from a change of dynamics or metric.
+Combine M13, M21 and M29. Center the hypotheses, derive the [one-qubit score](../science/memory.md#two-angles-per-arrival) and bound the cost of skipping settings. Compare the two margins with the cap-one obstruction. Explain how one local decay rate supports a joint crossing despite fixed optimal order with sublinear groups. Use the [unpolarized boundary case](../science/README.md#why-grouping-matters) and [related work](../references/README.md) to separate measurement resources from a change of dynamics or metric.

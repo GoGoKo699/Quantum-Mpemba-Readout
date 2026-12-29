@@ -8,7 +8,7 @@ Write $`z=a e^{-t}`$ for the transverse component, so the competing longitudinal
 D(\rho^{\otimes n},\sigma^{\otimes n})\le\sqrt{1-F(\rho,\sigma)^n}.
 ```
 
-Here and below $`D`$ denotes half trace distance. We ultimately need upper and lower bounds on the tilted signal that are separated by less than the change in order.
+Here and below $`D`$ denotes trace distance (half the trace norm of the difference). We ultimately need upper and lower bounds on the tilted signal that are separated by less than the change in order.
 
 ## Energy counts
 

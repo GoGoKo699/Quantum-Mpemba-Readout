@@ -18,7 +18,7 @@ From M01–M02, condition on whether a reset occurred. Recover the affine trajec
 
 ### M04 · What would a detector actually decide?
 
-From M02, specify two binary experiments and their priors. Use Watrous `3.1.1 to convert optimal success to the [distance convention](../science/README.md#two-separate-binary-tests). Comparing the alternatives directly would answer a different question.
+From M02, specify two binary experiments and their priors. Use Watrous Section 3.1.1 to convert optimal success to the [distance convention](../science/README.md#two-separate-binary-tests). Comparing the alternatives directly would answer a different question.
 
 ### M05 · Can either distance increase during cooling?
 
@@ -26,7 +26,7 @@ From M03–M04, simulate the later observation by locally resetting earlier inpu
 
 ### M06 · When is counting sufficient?
 
-From M04, diagonalize a commuting pair. Use the monotone likelihood ratio to compress the whole record to a threshold event, as in [energy counts](../science/joint.md#energy-counts) and Watrous `3.1.1.
+From M04, diagonalize a commuting pair. Use the monotone likelihood ratio to compress the whole record to a threshold event, as in [energy counts](../science/joint.md#energy-counts) and Watrous Section 3.1.1.
 
 ### M07 · How small a shift survives counting noise?
 
@@ -34,11 +34,11 @@ From M06, compare the change in mean minority count to its standard deviation. I
 
 ### M08 · Why square the fidelity?
 
-From M04, translate Watrous `3.2 and Theorem 3.33 into an upper limit on discrimination. Explain how tensor products amplify a small one-site loss. See [the tilt bound](../science/joint.md#upper-bound-for-the-tilt).
+From M04, translate Watrous Section 3.2 and Theorem 3.33 into an upper limit on discrimination. Explain how tensor products amplify a small one-site loss. See [the tilt bound](../science/joint.md#upper-bound-for-the-tilt).
 
 ### M09 · What does permutation symmetry preserve?
 
-From M02 and M04, distinguish symmetric vectors from operators unchanged by permuting qubits. Use Watrous ``7.1.1–7.1.2 and [the spin decomposition](../science/joint.md#a-joint-measurement-with-a-lower-guarantee) to explain why several spin sectors can matter.
+From M02 and M04, distinguish symmetric vectors from operators unchanged by permuting qubits. Use Watrous Sections 7.1.1–7.1.2 and [the spin decomposition](../science/joint.md#a-joint-measurement-with-a-lower-guarantee) to explain why several spin sectors can matter.
 
 ### M10 · Which way does a large spin point?
 

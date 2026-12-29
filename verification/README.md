@@ -1,0 +1,24 @@
+# Checking the order reversal
+
+From the repository root, run Python 3 with assertions enabled.
+
+```bash
+python -m pip install -r verification/requirements.txt
+python verification/check.py
+```
+
+Expected output from [the script](check.py) with [mpmath 1.3.0](requirements.txt) follows.
+
+```text
+Initial order certified for n >= 5027
+Interval inequalities passed at count threshold 541
+Interval inequalities passed at count threshold 507
+Dense and spin-sector distances agree for n = 2, 3, 4
+Joint score and likelihood remainder checks passed
+```
+
+The first calculation compares the Chernoff and squared fidelity bounds at time zero. For the [joint proof](../science/joint.md), the next two calculations use 40-decimal-place interval arithmetic. They check both limiting margins and the earlier and later inequalities at a million spins. The normal score is the error function at its argument divided by the square root of eight. Its alternating series has decreasing term magnitudes here. The last retained term and zero bound the uncertain final contribution after the previous partial sum. For the finite binomials, each proposed integer threshold must bracket the real crossover together with its successor. The script sums the masses up to that threshold. The exponent 995000 comes from a bath polarization of 0.999 minus twice 0.002, times the sample size.
+
+The remaining calculations use high-precision floating point. A less polarized bath allows higher spin excitations to matter. Compare dense tensor powers directly with exact spin-sector exponentials at sizes 2 through 4, to absolute tolerance 10⁻³⁵. The last check projects a two-qubit product onto a rotated Bell basis and computes the score and the nonlinear remainder from outcome probabilities. It tests the [group likelihood bounds](../science/blocks.md) for one entangled measurement.
+
+The inequalities at a million spins are bounds on optimal scores. No million-spin matrix is diagonalized. These checks do not prove convergence, the uniform adaptive result or properties of the underlying numerical library.

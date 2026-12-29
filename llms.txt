@@ -1,0 +1,11 @@
+# Quantum Mpemba Readout
+
+- Story and finite crossing: README.md, then science/README.md for preparations and limits.
+- Quantifiers: science/README.md. Each known preparation is tested separately against equilibrium. Use half trace distance, equal priors and one observation time per batch.
+- Joint proof: science/joint.md. Energy counts, initial affinity, squared fidelity, spin-sector replacement and finite-size bounds.
+- Adaptive converse: science/blocks.md. Conditional label representation, physical score ceiling, Gaussian variance completion and uniformity over times.
+- Study: learning/bridge.md connects Watrous to the calculations in learning/milestones.md.
+- Precedents: references/README.md and references/references.bib.
+- Reproduction: verification/README.md documents verification/check.py and verification/requirements.txt.
+
+One rate refers to the single-qubit generator. The crossing uses a fixed positive-temperature bath and independent copies. A sublinear group cap allows arbitrary classical feedback and excludes shared quantum resources across groups. The necessary linear group scale says nothing about the minimum persistent quantum memory.

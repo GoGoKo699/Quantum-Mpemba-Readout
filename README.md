@@ -2,7 +2,7 @@
 
 **Can a detector change which of two preparations appears to thermalize first?** Give each qubit the same chance per second of being replaced by a thermal qubit. All three Bloch components relax at one rate. An initial tilt away from the energy axis stays farther from equilibrium than a particular population error on every individual qubit.
 
-Measure many independent qubits together and the order **reverses**. A detector that measures only a vanishing fraction at a time misses the reversal, even if it optimizes every measurement using all previous outcomes.
+Measure many independent qubits together and the order **reverses**. A detector that measures only a vanishing fraction at a time and retains just classical outcomes misses the reversal. **One persistent qubit restores it**, even with one fresh input at a time.
 
 ## The two tests
 
@@ -17,7 +17,11 @@ Time is in units of the mean time between resets. The [theorem](science/README.m
 
 For the population error, count spins in the energy basis. To detect the tilt, [measure total spin and compare two directions within each spin sector](science/joint.md). This supplies the early lower bound. At the later time, a fidelity inequality rules out every possible joint measurement beating the population score.
 
-With only classical information passed between groups of $`o(n)`$ qubits, the [best tests](science/blocks.md) instead give the larger score to the population error throughout the limiting window. The cost is the largest coherent measurement group. Quantum memory carried across groups would change the problem. The speed comparison concerns distinguishability from the bath, not an increased microscopic decay rate.
+With only classical information passed between groups of $`o(n)`$ qubits, the [best tests](science/blocks.md) instead give the larger score to the population error throughout the limiting window. The cost is the largest coherent measurement group. The speed comparison concerns distinguishability from the bath, not an increased microscopic decay rate.
+
+## What can one qubit remember?
+
+[Quantum Purification Memory](https://github.com/GoGoKo699/Quantum-Purification-Memory) shows how to accumulate a binary signal by rotating two pairs of basis states. Center the tilt and equilibrium hypotheses around the energy axis, couple each arrival to a single memory qubit and read that qubit once. The [streaming test](science/memory.md) reaches a limiting early score of 0.944888 to six decimals, above the population score of 0.942632. Later, even a detector holding every input loses that advantage. Both optimized margins exceed 0.00225 for all sufficiently large batches.
 
 ## Reading and reproduction
 

@@ -50,12 +50,29 @@ def crossing():
         high = iv.sqrt(1-iv.exp(-v*v/4))
         population = normal_score(k*v)
         assert low < high
+        limit_bias = r*high
+        margin = I("0.00225")
+        if j == 541:
+            assert limit_bias > I("0.944887") and population < I("0.942633")
+            assert limit_bias-population > margin
+        else:
+            assert population-high > margin
         if j == 541:
             assert low > I("0.94495") and population < I("0.94264")
         else:
             assert high < I("0.24615") and population > I("0.24856")
         z = v/iv.sqrt(n)
         assert z < a
+        midpoint = iv.sqrt(r*r+z*z/4)
+        transverse = r*z/(2*midpoint)
+        lam2 = 1-transverse**2
+        radius = midpoint/iv.sqrt(lam2)
+        bias = radius*iv.sqrt(1-lam2**n)
+        assert 0 < radius and radius < 1
+        if j == 541:
+            assert I("0.94488") < bias and bias < I("0.94490")
+        else:
+            assert I("0.24589") < bias and bias < I("0.24591")
         w = p+k*s*z/2
         threshold = n*iv.log((1-p)/(1-w))/iv.log(w*(1-p)/(p*(1-w)))
         assert threshold > j and threshold < j+1

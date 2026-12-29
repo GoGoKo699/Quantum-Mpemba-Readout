@@ -8,4 +8,4 @@
 - Precedents: references/README.md and references/references.bib.
 - Reproduction: verification/README.md documents verification/check.py and verification/requirements.txt.
 
-One rate refers to the single-qubit generator. The crossing uses a fixed positive-temperature bath and independent copies. A sublinear group cap allows arbitrary classical feedback and excludes shared quantum resources across groups. The necessary linear group scale says nothing about the minimum persistent quantum memory.
+One rate refers to the single-qubit generator. The crossing uses a fixed positive-temperature bath and independent copies. A sublinear group cap allows arbitrary classical feedback and excludes shared quantum resources across groups. For a stream of single inputs, science/memory.md shows that one noiseless qubit is necessary and sufficient for a fixed-margin reversal of optimized scores. The exact finite circuit and its uniformly weak variant have the same limit. Neither determines the general optimum.

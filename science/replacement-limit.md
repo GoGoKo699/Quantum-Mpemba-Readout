@@ -6,7 +6,7 @@ In the [two discrimination experiments](README.md) permit a single qubit and arb
 A(c)>0\quad\Longleftrightarrow\quad 0\le c\lt c_0.
 ```
 
-In particular every fixed c ≥ 10³² rules out reversal, even using the upper limit for the tilt. This deliberately loose ceiling is an existence bound. The exact coefficient and performance at c = 0.004 remain open.
+In particular every fixed c ≥ 10³² rules out reversal, even using the upper limit for the tilt. This deliberately loose ceiling is an existence bound. The exact coefficient remains open. The [midpoint decision](restart-readout.md) establishes a positive margin at c = 0.004.
 
 At the late time v = 1/2 the [joint ceiling](joint.md) already gives the opposite strict ordering. At zero noise the [parity receiver](memory.md) has early margin greater than 0.00225. Coupling masks for two noise levels costs at most the absolute difference of their coefficients in total variation for each hypothesis. Hence the optimal bias changes by at most twice that difference by the triangle inequality. The best bias is nonincreasing since the cleaner link can simulate a dirtier one by independent extra replacements. The population bias is unchanged by energy counting. Thus the lower limit is continuous and nonincreasing. It remains to exclude a positive margin at some finite c.
 

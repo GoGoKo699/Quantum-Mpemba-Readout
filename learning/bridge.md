@@ -25,3 +25,13 @@ This illustrates why replacing the whole experiment by a single normal distribut
 Read [Chapter 2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf), Section 2.2, on quantum channels. Compare two ways to end each arrival. A measured classical label fixes the conditioning in the group proof. A retained qubit can still have off-diagonal entries. Conjugate by a two-qubit rotation and trace out just the specimen. Which terms in the new transverse component would disappear if you dephased the memory first?
 
 In the [centered test](../science/memory.md#center-the-actual-pair), draw the segment between the two hypotheses. Its midpoint lies on the new longitudinal axis, but its endpoints have different heights. Use Theorem 3.4 to check the sign of the decision and distinguish the achieved bias from the optimal score. In the update, follow the difference of the transverse components and the sum of the heights. This explains why unequal heights can cancel in the score even though the two input spectra differ.
+
+<a name="replacement-limit"></a>
+
+## A finite noise ceiling for any one-qubit receiver
+
+Why does an unobserved replacement permit a block converse, even if the receiver has already written classical data about earlier inputs?
+
+**Solution.** A complete replacement traces out the incoming qubit. Conditional on any earlier record, the next segment starts in the fixed maximally mixed state. Each segment and its instrument outcomes can therefore be modeled as one group measurement. For an upper bound the entire mask can even be given to the simulator.
+
+[Full argument](../science/replacement-limit.md) · [Check the calculation](../verification/check_replacement_limit.py)

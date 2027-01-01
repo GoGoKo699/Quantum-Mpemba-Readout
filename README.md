@@ -38,6 +38,12 @@ python verification/check.py
 
 The [verification guide](verification/README.md) explains the interval enclosures, direct finite-spin calculation and joint likelihood check.
 
+## A finite noise ceiling for any one-qubit receiver
+
+A quantitative comparison with a Gaussian test excludes a nonvanishing reversal for every one-qubit receiver above a finite constant expected replacement count.
+
+[Derivation and scope](science/replacement-limit.md) · [Worked example](learning/bridge.md#replacement-limit) · [Finite check](verification/check_replacement_limit.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

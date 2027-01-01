@@ -81,3 +81,7 @@ The population test is classical even with the most powerful detector. In contra
 The bath polarization is essential to this example. At $`r=0`$ the equilibrium is invariant under every unitary. Rotate each initial vector to the same axis. A depolarizing channel then takes the longer vector to the shorter while preserving equilibrium, certifying a fixed order at every size and cap. At the opposite endpoint a pure bath would invalidate the full-rank likelihood argument.
 
 The result concerns optimal discrimination with a single batch per decision. It does not preclude inferring a crossing from separately calibrated data or designing a nonoptimal statistic that crosses. No larger single-qubit relaxation exponent, circuit efficiency or universal crossing for arbitrary distance measures is claimed.
+
+## [A finite noise ceiling for any one-qubit receiver](replacement-limit.md)
+
+A quantitative comparison with a Gaussian test excludes a nonvanishing reversal for every one-qubit receiver above a finite constant expected replacement count.

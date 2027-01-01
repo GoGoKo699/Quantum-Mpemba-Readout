@@ -24,3 +24,9 @@ The remaining calculations use high-precision floating point. A less polarized b
 The inequalities at a million spins are bounds on optimal scores. No million-spin matrix is diagonalized. These checks do not prove convergence, the uniform adaptive result or properties of the underlying numerical library.
 
 The same interval loop checks the [one-qubit test](../science/memory.md) independently of the spin lower bound. It encloses the early limiting bias above 0.944887 and the limiting population score below 0.942633. It subtracts the interval bounds at both times and requires margins above 0.00225. At one million copies the explicit unshifted circuit gives a bias between 0.94488 and 0.94490 early and between 0.24589 and 0.24591 late. The late upper bound for the optimized score still comes from fidelity. The [matrix test](https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/88af17404b96f02c1b0d79f72ff7ad92645c6fae/verification/check_parity.py) separately evolves both actual hypotheses.
+
+## A finite noise ceiling for any one-qubit receiver
+
+[Proof](../science/replacement-limit.md)
+
+Run `python3 verification/check_replacement_limit.py` from the repository root using Python 3.10 or later. The test enumerates every replacement mask through ten inputs and checks the squared segment-length identity and the separation of the limiting scores at a conservative finite coefficient. The final line is `OK`. The finite test illustrates the argument. The general guarantee follows from the proof.

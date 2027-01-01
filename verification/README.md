@@ -30,3 +30,7 @@ The same interval loop checks the [one-qubit test](../science/memory.md) indepen
 [Proof](../science/replacement-limit.md)
 
 Run `python3 verification/check_replacement_limit.py` from the repository root using Python 3.10 or later. The test enumerates every replacement mask through ten inputs and checks the squared segment-length identity and the separation of the limiting scores at a conservative finite coefficient. The final line is `OK`. The finite test illustrates the argument. The general guarantee follows from the proof.
+
+## Can a midpoint decision preserve the thermal reversal?
+
+From the project root run `python3 verification/check_restart_readout.py` with assertions enabled. Expect `OK` on the final line. The [derivation](../science/restart-readout.md) explains the finite example and its limits.

@@ -23,6 +23,12 @@ With only classical information passed between groups of $`o(n)`$ qubits, the [b
 
 [Quantum Purification Memory](https://github.com/GoGoKo699/Quantum-Purification-Memory) shows how to accumulate a binary signal by rotating two pairs of basis states. Center the tilt and equilibrium hypotheses around the energy axis, couple each arrival to a single memory qubit and read that qubit once. The [streaming test](science/memory.md) reaches a limiting early score of 0.944888 to six decimals, above the population score of 0.942632. Later, even a detector holding every input loses that advantage. Both optimized margins exceed 0.00225 for all sufficiently large batches.
 
+## Can a midpoint decision preserve the thermal reversal?
+
+A one-qubit receiver that records one classical bit halfway through the stream retains both strict Mpemba orderings at unflagged replacement probability 0.004/n per gap.
+
+[Derivation](science/restart-readout.md) · [Worked connection](learning/bridge.md) · [Finite check](verification/check_restart_readout.py)
+
 ## Reading and reproduction
 
 - [Model, theorem and interpretation](science/README.md) · [Proof for joint measurements](science/joint.md) · [Proof for adaptive groups](science/blocks.md)

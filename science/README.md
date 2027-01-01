@@ -85,3 +85,7 @@ The result concerns optimal discrimination with a single batch per decision. It 
 ## [A finite noise ceiling for any one-qubit receiver](replacement-limit.md)
 
 A quantitative comparison with a Gaussian test excludes a nonvanishing reversal for every one-qubit receiver above a finite constant expected replacement count.
+
+## [Can a midpoint decision preserve the thermal reversal?](restart-readout.md)
+
+A one-qubit receiver that records one classical bit halfway through the stream retains both strict Mpemba orderings at unflagged replacement probability 0.004/n per gap.

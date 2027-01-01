@@ -35,3 +35,9 @@ Why does an unobserved replacement permit a block converse, even if the receiver
 **Solution.** A complete replacement traces out the incoming qubit. Conditional on any earlier record, the next segment starts in the fixed maximally mixed state. Each segment and its instrument outcomes can therefore be modeled as one group measurement. For an upper bound the entire mask can even be given to the simulator.
 
 [Full argument](../science/replacement-limit.md) · [Check the calculation](../verification/check_replacement_limit.py)
+
+## Can a midpoint decision preserve the thermal reversal?
+
+After a positive first measurement, the prior odds for the two signs change. The second receiver should tilt toward the favored sign. Compare its gain with the loss incurred by halving the coherent storage time.
+
+[Follow the argument](../science/restart-readout.md) · [Check the example](../verification/check_restart_readout.py)

@@ -13,3 +13,6 @@ One rate refers to the single-qubit generator. The crossing uses a fixed positiv
 A finite noise ceiling for any one-qubit receiver
 A quantitative comparison with a Gaussian test excludes a nonvanishing reversal for every one-qubit receiver above a finite constant expected replacement count.
 Read science/replacement-limit.md for the proof, learning/bridge.md for the exercise and verification/README.md for the check.
+
+Can a midpoint decision preserve the thermal reversal?
+A one-qubit receiver that records one classical bit halfway through the stream retains both strict Mpemba orderings at unflagged replacement probability 0.004/n per gap. See science/restart-readout.md for the assumptions and proof, learning/bridge.md for the intuition and verification/check_restart_readout.py for the finite check.
